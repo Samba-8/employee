@@ -106,7 +106,7 @@ st.markdown(
 # ─────────────────────────────────────────────
 #  HEADER
 # ─────────────────────────────────────────────
-st.markdown('<div class="main-title">👥 Employee Turnover Prediction System</div>', unsafe_allow_html=True)
+st.markdown('<div class="main-title">👥 AttriSense</div>', unsafe_allow_html=True)
 st.markdown('<div class="sub-title">IdeaSpice HR Analytics · Final Year Project · Powered by Ensemble ML</div>', unsafe_allow_html=True)
 
 # ─────────────────────────────────────────────
