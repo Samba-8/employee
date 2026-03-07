@@ -30,7 +30,7 @@ from scipy import stats
 #  PAGE CONFIG
 # ─────────────────────────────────────────────
 st.set_page_config(
-    page_title="Employee Turnover Prediction",
+    page_title= "AttriSense",
     page_icon="👥",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -45,7 +45,7 @@ st.markdown(
         .main-title {
             font-size: 2.4rem;
             font-weight: 700;
-            color: #1a237e;
+            color: #36f589;
             text-align: center;
             margin-bottom: 0.2rem;
         }
